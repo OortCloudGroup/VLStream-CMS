@@ -4,13 +4,15 @@ VLStream CMS 是一套单租户视频管理控制台。登录后可按权限管�
 
 ## Windows 桌面版
 
-**[下载 Windows 10 / 11 x64 一键安装包](https://github.com/OortCloudGroup/VLStream-CMS/releases/download/v0.1.0/VLStream-CMS-Desktop-0.1.0-win-x64.exe)** · [SHA-256](https://github.com/OortCloudGroup/VLStream-CMS/releases/download/v0.1.0/VLStream-CMS-Desktop-0.1.0-win-x64.exe.sha256) · [安装与使用](INSTALL.md#桌面版)
+**[下载 Windows 10 / 11 x64 一键安装包](https://github.com/OortCloudGroup/VLStream-CMS/releases/download/v0.1.1/VLStream-CMS-Desktop-0.1.1-win-x64.exe)** · [SHA-256](https://github.com/OortCloudGroup/VLStream-CMS/releases/download/v0.1.1/VLStream-CMS-Desktop-0.1.1-win-x64.exe.sha256) · [安装与使用](INSTALL.md#桌面版)
 
-1. 双击 EXE，点击「立即安装」。系统盘需预留至少 4 GB。程序自带运行环境和数据库，无需安装 Docker、Java 或 Node.js。
+1. 双击 EXE，点击「立即安装」。系统盘需预留至少 6 GB。程序自带运行环境和数据库，无需安装 Docker、Java 或 Node.js。
 2. 首次启动设置本机管理员密码。等初始化完成，在 AI 首页点击「登录」，输入账号 `admin` 和刚设置的密码。
 3. 以后从桌面或开始菜单打开 VLStream CMS。各电脑的数据独立，卸载会保留本机数据。
 
-桌面版的控制台在应用窗口中打开。下方的端口、命令和随机密码文件只适用于 Docker 部署。在线 AI 和视频服务需另行接入。
+桌面版的控制台在应用窗口中打开。下方的端口、命令和随机密码文件只适用于 Docker 部署。默认使用内置设备库和媒体服务，无需手动填写 WVP 地址。实际视频需要摄像机和正确的接入参数，在线 AI 和收费算力需要平台授权。
+
+**从 0.1.0 升级**　先完全退出应用，备份 `%LOCALAPPDATA%\VLStream CMS\Instance`，再运行 0.1.1 安装程序，点击「重新安装」。用原账号、密码登录。进入「设备管理 → VLStream 协议」可查看媒体状态，把鼠标移到设备行上可看到操作按钮。进入「事件管理 → 主动安全」可切换事件状态。未接入设备或事件源时，列表为空。
 
 ## Docker 部署包
 
